@@ -49,6 +49,8 @@ function VideoProjects ({obj}) {
 
 export function Video () {
   const [showA1V8, setShowA1V8] = createSignal(false);
+  const [showVJ, setShowVJ] = createSignal(false);
+  const [showCCF, setShowCCF] = createSignal(false);
   const [showSucursalFest, setShowSucursalFest] = createSignal(false);
   const [showSemanaBio, setShowSemanaBio] = createSignal(false);
   const [showCop16, setShowCop16] = createSignal(false);
@@ -72,6 +74,14 @@ export function Video () {
 
   const open_A1V8 = () => {
     setShowA1V8(prev => !prev);
+  }
+
+  const open_VJ = () => {
+    setShowVJ(prev => !prev);
+  }
+
+  const open_CCF = () => {
+    setShowCCF(prev => !prev);
   }
   
   const open_SucursalFest = () => {
@@ -162,6 +172,12 @@ export function Video () {
       <ul>
         <li id="a1v8" class={styles.proyecto} onclick={open_A1V8}>AV8 <span class={styles.type}>Proyecto Artístico</span> / 2025</li>
         {showA1V8() && (<VideoProjects obj={videosApi.a1v8}/>)}
+
+        <li id="vjs" class={styles.proyecto} onclick={open_VJ}>VJing <span class={styles.type}>VJ</span> / 2026</li>
+        {showVJ() && (<VideoProjects obj={videosApi.vjsanti}/>)}
+
+        <li id="vjs" class={styles.proyecto} onclick={open_CCF}>Video Poesia <span class={styles.type}>Performance</span> / 2026</li>
+        {showCCF() && (<VideoProjects obj={videosApi.colfilmfest}/>)}
 
         <li id="sucursalfest_" class={styles.proyecto} onclick={open_SucursalFest}>Astronativo en el Sucursal Fest <span class={styles.type}>Concierto - Visuales</span> / 2025</li>
         {showSucursalFest() && (<VideoProjects obj={videosApi.sucursalfest}/>)}

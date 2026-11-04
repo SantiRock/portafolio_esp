@@ -9,13 +9,13 @@ export const videosApi = {
       "Proyecto participante de la exposiciòn colectiva RGB Realidades Generativas Brillantes, muestra AV sobre Vjismo en Colombia en Mayo-Junio 2025 en la Cinemateca de Bogotá.",
     enlaces: [
       {
-        id: "a1v8web",
+        id: "av8web",
         enlace: "https://av8visual.vercel.app/",
         text: "WebSite",
       },
       {
         id: "oficina1",
-        enlace: "https://oficina-shaders.vercel.app/",
+        enlace: "https://santirock.github.io/oficina_shaders/",
         text: "Oficina: Shaders ao Vivo",
       },
       {
@@ -62,6 +62,82 @@ export const videosApi = {
       },
     ],
   },
+  vjsanti: {
+    title: "VJSanti",
+    fecha: "2026",
+    concepto:
+      "Vjing",
+    enlaces: [
+      {
+        id: "vjsanti",
+        enlace: "https://vjsanti.vercel.app/",
+        text: "VJSanti",
+      },
+    ],
+  },
+    colfilmfest: {
+    id: "colfilm_fest",
+    title: "VideoPoesia : Festival de Cine Colombiano em SP",
+    fecha: "2026",
+    lugar: "São Paulo, Brasil",
+    cargo: "Artista de Video",
+    equipo: [
+      {
+        id: "poeta",
+        cargo: "Poeta",
+        nombre: "Diogo Cardoso",
+      },
+      {
+        id: "prod",
+        cargo: "Producción",
+        nombre: "Diana Gomez",
+      },
+      {
+        id: "agra",
+        cargo: "Agradecimientos",
+        nombre: "John Gaspar, Dexpierte Colectivo, Daniela Hernandez Solano, Biblioteca Mario de Andrade",
+      },
+    ],
+    concepto:
+      "Performance de Video Poesia en el marco del 4to festival de Cine Colombiano en São Paulo",
+    misiones: "Performance de video, preparación y mezcla de video en vivo.",
+    stack: "Resolume, Photopea, DaVinci, Shaders glsl",
+    duracion: "8min",
+    aforo: "unas 40 personas",
+    enlaces: [
+      {
+        id: "cinecolfest",
+        enlace: "https://www.instagram.com/colombiamigrantesp/",
+        text: "Festival de Cine Colombiano em São Paulo",
+      },
+    ],
+    images: [
+      {
+        id: 1,
+        srcset: "",
+        src: "/portafolio_esp/images/video/filmcolfestsp2026/img1@2x.jpg",
+        image: "/portafolio_esp/images/video/filmcolfestsp2026/img1.jpg",
+        alt: "ccfsp1",
+        credit: "Diana Gomez",
+      },
+      {
+        id: 2,
+        srcset: "",
+        src: "/portafolio_esp/images/video/filmcolfestsp2026/img2@2x.jpg",
+        image: "/portafolio_esp/images/video/filmcolfestsp2026/img2.jpg",
+        alt: "ccfsp2",
+        credit: "Diana Gomez",
+      },
+      {
+        id: 3,
+        srcset: "",
+        src: "/portafolio_esp/images/video/filmcolfestsp2026/img3@2x.jpg",
+        image: "/portafolio_esp/images/video/filmcolfestsp2026/img3.jpg",
+        alt: "ccfsp3",
+        credit: "Diana Gomez",
+      },
+    ],
+  },
 
   sucursalfest: {
     id: "sucursal_fest",
@@ -95,7 +171,7 @@ export const videosApi = {
       "Presentación del proyecto Astonativo en el marco del festival de la diversidad Sucursal Fest 2025 de Cali, Colombia. En esta ocación utilicé AI como parte del proceso de creación de imagen y creé mi propia interfaz personalisada sobre Touch Designer.",
     misiones: "Performance de video, VJing, mezcla de video en vivo.",
     stack: "TouchDesigner, AI.",
-    duración: "30min",
+    duracion: "30min",
     aforo: "unas 2000 personas, publico flotante",
     apoyo: "Secretaria de Cultura de Cali, Alcaldía de Cali",
     enlaces: [
@@ -205,7 +281,7 @@ export const videosApi = {
       "Presentación del proyecto Astonativo en el marco de la programación artística de la Semana de la Biodiversidad de Cali 2005. En esta ocación utilicé AI como parte del proceso de creación de imagen y creé mi propia interfaz personalisada sobre Touch Designer.",
     misiones: "Performance de video, VJing, mezcla de video en vivo.",
     stack: "TouchDesigner, AI.",
-    duración: "30min",
+    duracion: "30min",
     aforo: "unas 500 personas, publico flotante",
     apoyo: "Alcaldía de Santiago de Cali",
     enlaces: [
@@ -280,7 +356,7 @@ export const videosApi = {
       "Presentación del proyecto Astronativo en el marco de programación artísitica de la COP16",
     misiones: "Performance de video, VJing, mezcla de video en vivo.",
     stack: "Resolume",
-    duración: "45 min",
+    duracion: "45 min",
     aforo: "2000 personas, publico flotante",
     apoyo: "Ministerio de Ambiente de Colombia",
     enlaces: [
@@ -475,7 +551,7 @@ export const videosApi = {
     misiones:
       "Performance de video, VJing, mezcla de video en vivo. Montaje y desmontaje de equipos de video.",
     stack: "Resolume, Quartz Composer",
-    duración: "6 horas",
+    duracion: "6 horas",
     aforo: "2000 personas, publico flotante",
     apoyo:
       "Mix'Art Myrys, Le Proyectarium, 5 minutes, Les Productions du Possible",
@@ -593,7 +669,7 @@ export const videosApi = {
     misiones:
       "Montaje de video-mapping (video y audio), asistencia en creación y mezcla en vivo, estructura de línea de tiempo y setteo del programa de proyección (resolume). Producción de material visual, animaciones.",
     stack: "Resolume, Suite Adobe",
-    duración: "50 min",
+    duracion: "50 min",
     aforo: "50 personas por función / 5 funciones en total",
     reconocimientos:
       "Video-Mapping nominado en los Video Mapping Awards del European Mapping Center (Lille/Fr) de 2019",
@@ -742,7 +818,7 @@ export const videosApi = {
     misiones:
       "Performance de video, mezlca de video en vivo. Aportar a la propuesta escenica en estrucutura temporal e ilumincación.",
     stack: "Resolume",
-    duración: "25 min",
+    duracion: "25 min",
     aforo: "250 por presentación / 2 presentaciones",
     apoyo: "Berlin Festpiele, Berlin Circus Festival",
     enlaces: [
@@ -859,7 +935,7 @@ export const videosApi = {
     concepto: "Concurso de video mapping mezclado en vivo.",
     misiones: "Creación y perofrmance de video mapping.",
     stack: "Resolume",
-    duración: "5 min",
+    duracion: "5 min",
     aforo: "100 personas por ronda, 2 rondas",
     reconocimientos: "Finalista del concurso",
     apoyo: "LPM, Video Mapping Mexico",
@@ -939,7 +1015,7 @@ export const videosApi = {
     misiones:
       "Diseñar video-mapping y coordinar visuales (vjing, vjs, mezcla de video en vivo) del festival. Montaje y desmontaje de equipos de video.",
     stack: "Resolume",
-    duración: "2 días, 8-10 horas por día",
+    duracion: "2 días, 8-10 horas por día",
     aforo: "alrededor de 1500 personas por noche",
     apoyo:
       "Scratch Assembly, Mix'Art Myrys, Le Proyectarium, 5 minutes, Tv Bruits, Didier Bonmaison, Vicent Dombret, Mutha, Maïlis Gourdon",
@@ -1015,7 +1091,7 @@ export const videosApi = {
       "Para la noche europea de los museos de 2018 y 2019, se me encomendo hacer un video-mapping, de temática libre en 2018 y bajo la temática de los superhéroes en 2019",
     misiones: "Concepto y ejecución de video-mapping",
     stack: "Resolume",
-    duración: "7 horas",
+    duracion: "7 horas",
     aforo: "alrededor de 15000 personas, publico flotante",
     reconocimentos: "",
     apoyo: "Culture en Mouvements, Le Proyectarium",
@@ -1096,7 +1172,7 @@ export const videosApi = {
       "Remezcla de video en vivo a partir de diferentes medias visuales y sonoros: voz, paisaje sonoo, música, video documental, animación, imagén generativa, 3D, video pirateo, entre otros. La idea era crear un viaje por diferentes matices de la cultura colombiana.",
     misiones: "Concepto y presentación de performance audiovisual",
     stack: "Resolume",
-    duración: "45 min",
+    duracion: "45 min",
     aforo: "50 personas",
     reconocimentos: "",
     apoyo: "Festival Locombia, Guayabo Colectivo",
@@ -1146,7 +1222,7 @@ export const videosApi = {
       "En el marco del evento Clutchorama propuse esta pieza audiovisual inmersiva que constaba de 3 pantallas a escala humana y con la cual se interactuaba por medio de un microfono, modificando el contenido audiovisual audio-reactivamente.",
     misiones: "Concepto y montaje",
     stack: "Resolume, Matrox, Arduino, Pure Data",
-    duración: "7 horas",
+    duracion: "7 horas",
     aforo: "3000 personas, publico flotante",
     apoyo: "Pôle Video, Le Proyectarium, Claudio Nervi",
     enlaces: [
@@ -1333,7 +1409,7 @@ export const videosApi = {
       "Show visual para presentación del grupo de rock Electric Mistakes en el festival Estero Picnic.",
     misiones: "Concepto, producción y performance de show visual.",
     stack: "Resolume",
-    duración: "45 min",
+    duracion: "45 min",
     aforo: "1000 personas",
     images: [
       {
@@ -1432,7 +1508,7 @@ export const videosApi = {
     misiones:
       "Asistir la puesta en escena y técnica de video. Operar proyecciones durante presentaciones.",
     stack: "Resolume",
-    duración: "1 hora",
+    duracion: "1 hora",
     aforo: "alrededor de 30 personas por presentación.",
     reconocimientos: "",
     apoyo: "",
@@ -1486,7 +1562,7 @@ export const videosApi = {
       "Show visual para la presentación del grupo Famia Suto en Hip-Hop al Parque 2015",
     misiones: "Concepto y performance de video",
     stack: "Resolume",
-    duración: "45 min",
+    duracion: "45 min",
     aforo: "alrededor de 5000 personas",
     images: [
       {
@@ -1554,7 +1630,7 @@ export const videosApi = {
     ],
     concepto: "Obra de teatro con proyecciones.",
     misiones: "Realizar videos para la obra",
-    duración: "45 min",
+    duracion: "45 min",
     enlaces: [
       {
         id: "kiosko",

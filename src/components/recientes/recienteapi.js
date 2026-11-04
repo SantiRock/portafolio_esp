@@ -15,7 +15,7 @@ export const recentapi = {
       },
       {
         id: "oficina1",
-        enlace: "https://oficina-shaders.vercel.app/",
+        enlace: "https://santirock.github.io/oficina_shaders/",
         text: "Workshop: Shaders ao Vivo",
       },
       {
@@ -71,6 +71,19 @@ export const recentapi = {
         id: "zhizhwaa",
         enlace: "https://santirock.github.io/zhizhwa/",
         text: "Zhizhwa",
+      },
+    ],
+  },
+  vjsanti: {
+    title: "VJSanti",
+    fecha: "2026",
+    concepto:
+      "Vjing",
+    enlaces: [
+      {
+        id: "vjsanti",
+        enlace: "https://vjsanti.vercel.app/",
+        text: "VJSanti",
       },
     ],
   },
