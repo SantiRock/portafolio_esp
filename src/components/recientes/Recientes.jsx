@@ -42,11 +42,11 @@ export function Recientes () {
     return(
         <div class={styles.container}>
             <ul>
+                <li id="vjs" class={styles.proyecto} onclick={open_vj}>Música Visual <span class={styles.type}>Arte Digital</span> / 2027</li>
+                {showVJ() && (<Recent obj={recentapi.mv}/>)}
+
                 <li id="av8" class={styles.proyecto} onclick={open_av8}>AV8 <span class={styles.type}>Arte Digital</span> / 2025 - 2026</li>
                 {showAV8() && (<Recent obj={recentapi.av8}/>)}
-
-                <li id="vjs" class={styles.proyecto} onclick={open_vj}>VJing <span class={styles.type}>VJ</span> / 2026</li>
-                {showVJ() && (<Recent obj={recentapi.vjsanti}/>)}
 
                 <li id="zhizhwa" class={styles.proyecto} onclick={open_Zhizhwa}>Zhizhwa <span class={styles.type}>net art</span> / 2025</li>
                 {showZhizwha() && (<Recent obj={recentapi.zhizhwa}/>)}

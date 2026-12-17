@@ -24,11 +24,6 @@ export const recentapi = {
         text: "Introducción a los Shaders",
       },
       {
-        id: "insta",
-        enlace: "https://www.instagram.com/av8visual/",
-        text: "Instagram",
-      },
-      {
         id: "rgb",
         enlace: "https://www.instagram.com/rgbexpo2025/",
         text: "RGB Realidades Generativas Colectivas",
@@ -74,16 +69,21 @@ export const recentapi = {
       },
     ],
   },
-  vjsanti: {
-    title: "VJSanti",
-    fecha: "2026",
+  mv: {
+    title: "Música Visual",
+    fecha: "2027",
     concepto:
-      "Vjing",
+      "Proyecto enfocado al Desarrollo de visuales para música en vivo por medui de creative coding",
     enlaces: [
       {
-        id: "vjsanti",
-        enlace: "https://vjsanti.vercel.app/",
-        text: "VJSanti",
+        id: "mv",
+        enlace: "https://musicavisual.vercel.app/",
+        text: "Música Visual",
+      },
+            {
+        id: "insta",
+        enlace: "https://www.instagram.com/musicavisualxx/",
+        text: "Instagram",
       },
     ],
   },

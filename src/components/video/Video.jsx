@@ -170,7 +170,7 @@ export function Video () {
   return(
     <div class={styles.container}>
       <ul>
-        <li id="a1v8" class={styles.proyecto} onclick={open_A1V8}>AV8 <span class={styles.type}>Proyecto Artístico</span> / 2025</li>
+        <li id="a1v8" class={styles.proyecto} onclick={open_A1V8}>AV8 <span class={styles.type}>Arte Digital</span> / 2025</li>
         {showA1V8() && (<VideoProjects obj={videosApi.a1v8}/>)}
 
         <li id="vjs" class={styles.proyecto} onclick={open_VJ}>VJing <span class={styles.type}>VJ</span> / 2026</li>

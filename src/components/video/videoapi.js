@@ -25,11 +25,6 @@ export const videosApi = {
         text: "Introducción a los Shaders",
       },
       {
-        id: "insta",
-        enlace: "https://www.instagram.com/av8visual/",
-        text: "Instagram",
-      },
-      {
         id: "rgb",
         enlace: "https://www.instagram.com/rgbexpo2025/",
         text: "RGB Realidades Generativas Colectivas",
